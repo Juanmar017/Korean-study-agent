@@ -1,0 +1,93 @@
+﻿@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Trebuchet MS', 'Noto Sans KR', sans-serif;
+    background: #eee7dc;
+    color: #243746;
+    overflow-x: hidden;
+  }
+
+  .korean-text {
+    font-family: 'Noto Sans KR', sans-serif;
+  }
+}
+
+.app-shell {
+  background: radial-gradient(circle at 12% 0%, #fffaf3 0, #f4eee5 38%, #e7ded2 100%);
+}
+
+.chat-shell {
+  background: #fffaf3;
+  border: 1px solid #d8cfc2;
+}
+
+.chat-toolbar {
+  background: #f7f2e9;
+  border-color: #d8cfc2;
+}
+
+.chat-messages {
+  background: #fffaf3;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0b0f19;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* 3D Flashcard flip styles */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Glow and glass effects */
+.shadow-glow-indigo {
+  box-shadow: 0 0 25px -5px rgba(99, 102, 241, 0.35);
+}
+
+.shadow-glow-emerald {
+  box-shadow: 0 0 25px -5px rgba(16, 185, 129, 0.3);
+}
+
+.shadow-glow-amber {
+  box-shadow: 0 0 25px -5px rgba(245, 158, 11, 0.3);
+}
+
+.glass-nav {
+  background: rgba(255, 250, 243, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid #d8cfc2;
+}
+
+.glass-panel {
+  background: rgba(18, 24, 38, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
